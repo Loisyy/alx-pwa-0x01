@@ -16,7 +16,7 @@ const Header: React.FC = () => {
         </nav>
 
         <div className="hidden md:flex">
-          <Button title="Sign in" />
+          <Button>Sign in</Button>
         </div>
       </div>
     </header>
