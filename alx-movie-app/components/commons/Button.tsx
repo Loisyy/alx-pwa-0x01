@@ -1,12 +1,14 @@
+// components/common/Button.tsx
 import React from "react";
 
-type ButtonProps = {
+interface ButtonProps {
+  onClick?: () => void;
   children: React.ReactNode;
-};
+}
 
-const Button: React.FC<ButtonProps> = ({ children }) => {
+const Button: React.FC<ButtonProps> = ({ onClick, children }) => {
   return (
-    <button>
+    <button onClick={onClick}>
       {children}
     </button>
   );
