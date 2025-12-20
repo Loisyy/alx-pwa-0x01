@@ -75,10 +75,15 @@ const Movies: React.FC<MProps> = () => {
           <h1 className="text-lg md:text-6xl font-bold">{year} {genre} Movie List</h1>
 
           <div className="flex flex-wrap space-x-0 md:space-x-4 mt-4 md:mt-0">
-            {['All', 'Animation', 'Comedy', 'Fantasy'].map((genre: string, key: number) => (
-              <Button title={genre} key={key} action={() => setGenre(genre)} />
-            ))}
-          </div>
+  {['All', 'Animation', 'Comedy', 'Fantasy'].map((genre) => (
+    <Button
+      key={genre}
+      title={genre}
+      action={() => setGenre(genre)}
+    />
+  ))}
+</div>
+
         </div>
 
         {/* Movie list */}

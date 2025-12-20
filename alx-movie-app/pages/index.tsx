@@ -23,9 +23,7 @@ const Home: React.FC = () => {
             Explore the latest blockbuster movies and your personal favorites.
           </p>
 
-          <Button onClick={() => router.push("/movies")}>
-            Browse Movies
-          </Button>
+        <Button title="Browse Movies" action={() => router.push("/movies")} />
         </div>
       </section>
 
@@ -38,9 +36,7 @@ const Home: React.FC = () => {
           Sign up today to get access to exclusive movie content.
         </p>
 
-        <Button>
-          Get Started
-        </Button>
+       <Button title="Get Started" />
       </section>
     </div>
   );
