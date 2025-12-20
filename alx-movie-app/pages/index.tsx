@@ -41,6 +41,7 @@ const Home: React.FC = () => {
         <Button>
           Get Started
         </Button>
+      </section>
     </div>
   );
 };
