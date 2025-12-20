@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   images: {
     domains: ["m.media-amazon.com"],
   },
+  // ✅ This disables Turbopack so next-pwa works
+  turbopack: {},
 };
 
 export default withPWA({
